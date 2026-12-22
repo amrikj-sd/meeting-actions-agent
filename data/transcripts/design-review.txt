@@ -1,0 +1,12 @@
+Sara: Quick design review. Two topics: the onboarding screens and the icon set.
+Maya: Onboarding first. The second screen is too crowded.
+Sara: Agreed. Tommy, can you cut it down to three fields by Friday?
+Tom: Yes, I'll do it by Friday.
+Leo: Should we also add a progress bar?
+Maya: No. We decided to keep onboarding to three screens with no progress bar for now.
+Sara: Icons next. Priya from the agency is redrawing them. Priya will send the new set tomorrow.
+Maya: Leo, once they arrive, please check them against the brand guide.
+Leo: Sure, I'll check them the day they land.
+Tom: I was going to update the icon font too, but never mind, Priya's set replaces it.
+Sara: One open point: do we need dark-mode variants? Nobody knows yet.
+Maya: I'll ask the brand team about dark mode and report back next Monday.

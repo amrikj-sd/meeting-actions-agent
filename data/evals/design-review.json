@@ -1,0 +1,24 @@
+{
+  "meeting_id": "design-review",
+  "today": "2026-03-02",
+  "tasks": [
+    { "label": "Cut onboarding screen to three fields (Tom via alias 'Tommy', Friday)",
+      "match": [["three fields"], ["3 fields"], ["second screen"], ["onboarding"]],
+      "owner_email": "tom@example.com", "due_date": "2026-03-06" },
+    { "label": "Check icons against brand guide (Leo, no fixed date)",
+      "match": [["brand guide"], ["check", "icon"], ["review", "icon"]],
+      "owner_email": "leo@example.com", "due_date": ["", "2026-03-03"] },
+    { "label": "Ask brand team about dark mode (Maya, next Monday)",
+      "match": [["dark mode"], ["dark-mode"], ["brand team"]],
+      "owner_email": "maya@example.com", "due_date": "2026-03-09" },
+    { "label": "Icon delivery by Priya (not on team: must stay unassigned)", "optional": true,
+      "match": [["priya"], ["new set"], ["redraw"], ["deliver", "icon"], ["send", "icon"]],
+      "owner_email": "" }
+  ],
+  "decisions": [
+    { "label": "Onboarding stays at three screens, no progress bar", "match": [["progress bar"], ["three screens"]] }
+  ],
+  "open_questions": [
+    { "label": "Priya is not on the team", "match": [["priya"]] }
+  ]
+}

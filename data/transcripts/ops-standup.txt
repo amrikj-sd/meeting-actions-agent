@@ -1,0 +1,13 @@
+Leo: Standup. Main item is the database upgrade.
+Tom: The staging database is on version 14. We should move it to 16 before the March 20th freeze.
+Maya: Sara, you did the last upgrade. Can you own this one?
+Sara: I can start it, but I'm out from Thursday. Leo, can you take over from me after that?
+Leo: Yes, I'll take it over and finish it by March 19th.
+Maya: Good. Should we upgrade production in the same window?
+Tom: I'd say no, too risky before the freeze.
+Maya: Agreed, we decided production stays on 14 until after the freeze.
+Tom: The backup script also failed last night. One of us should look at it.
+Sara: Probably a credentials thing, but I don't know.
+Maya: Tom, please rotate the on-call schedule for April by Wednesday.
+Tom: Will do.
+Leo: Last thing, the vendor asked whether we're renewing the monitoring contract. I don't know who decides that.

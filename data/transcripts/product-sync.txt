@@ -1,0 +1,16 @@
+Maya: Morning all. Three things today: the checkout bug, the pricing page, and the March release.
+Tom: On checkout, I found the cause. The coupon field double-applies the discount when you hit back.
+Maya: Can you get a fix out?
+Tom: Yes, I'll have the fix up for review by Wednesday.
+Sara: I can review it as soon as it's up.
+Maya: Great. Pricing page next. Leo, where are we on the copy?
+Leo: Draft is done, but legal hasn't seen it.
+Maya: Okay, we decided we are not launching the new pricing until legal signs off. Leo, please send the draft to legal today.
+Leo: Will do.
+Tom: Also, someone should look at the flaky login tests. They failed three times this week.
+Maya: Agreed, that needs an owner. Let's figure that out offline.
+Sara: For the March release, I'll write the release notes. Actually, Tom, you know the checkout change best, can you take the notes instead?
+Tom: Sure, I'll take the release notes, due end of next week.
+Maya: Last thing, Sam from the data team asked for the usage numbers. Can someone send those?
+Leo: I think Sam meant the monthly export, not the dashboard. I'm not sure.
+Maya: Let's confirm with Sam before anyone sends anything. Thanks everyone.

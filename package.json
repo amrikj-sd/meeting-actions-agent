@@ -1,0 +1,22 @@
+{
+  "name": "meeting-actions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Practice starter: turn a meeting transcript into action items with an agentic loop",
+  "type": "module",
+  "scripts": {
+    "baseline": "tsx src/baseline.ts",
+    "agent": "tsx src/agent.ts",
+    "typecheck": "tsc --noEmit",
+    "eval": "tsx src/eval/run.ts",
+    "web": "tsx src/web/server.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0"
+  }
+}

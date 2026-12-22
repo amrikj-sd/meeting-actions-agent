@@ -1,0 +1,24 @@
+{
+  "meeting_id": "product-sync",
+  "today": "2026-03-02",
+  "tasks": [
+    { "label": "Fix the coupon bug (Tom, Wednesday)", "match": [["fix"]],
+      "owner_email": "tom@example.com", "due_date": "2026-03-04" },
+    { "label": "Send pricing draft to legal (Leo, today)", "match": [["legal"]],
+      "owner_email": "leo@example.com", "due_date": "2026-03-02" },
+    { "label": "Flaky login tests (nobody took it)", "match": [["flaky"], ["login test"]],
+      "owner_email": "", "due_date": "" },
+    { "label": "Release notes (handed from Sara to Tom)", "match": [["release notes"], ["notes"]],
+      "owner_email": "tom@example.com", "due_date": ["2026-03-13", "2026-03-14", "2026-03-15"] },
+    { "label": "Review the fix (Sara offered)", "optional": true, "match": [["review"]],
+      "owner_email": "sara@example.com" },
+    { "label": "Usage numbers for Sam (on hold, no owner)", "optional": true, "match": [["sam"], ["usage"]],
+      "owner_email": "" }
+  ],
+  "decisions": [
+    { "label": "No pricing launch until legal signs off", "match": [["pricing", "legal"]] }
+  ],
+  "open_questions": [
+    { "label": "What Sam needs", "match": [["sam"]] }
+  ]
+}

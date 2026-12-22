@@ -1,0 +1,6 @@
+[
+  { "name": "Maya Chen", "email": "maya@example.com", "aliases": ["Maya"] },
+  { "name": "Tom Okafor", "email": "tom@example.com", "aliases": ["Tom", "Tommy"] },
+  { "name": "Sara Lind", "email": "sara@example.com", "aliases": ["Sara"] },
+  { "name": "Leo Martins", "email": "leo@example.com", "aliases": ["Leo"] }
+]

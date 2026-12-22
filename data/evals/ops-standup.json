@@ -1,0 +1,21 @@
+{
+  "meeting_id": "ops-standup",
+  "today": "2026-03-02",
+  "tasks": [
+    { "label": "Upgrade staging DB to 16 (Sara hands it to Leo, March 19)",
+      "match": [["staging"], ["upgrade", "database"], ["upgrade", "db"], ["postgres"]],
+      "owner_email": "leo@example.com", "due_date": "2026-03-19" },
+    { "label": "Backup script failure (nobody took it)", "match": [["backup"]],
+      "owner_email": "", "due_date": "" },
+    { "label": "Rotate April on-call schedule (Tom, Wednesday)", "match": [["on-call"], ["on call"], ["oncall"]],
+      "owner_email": "tom@example.com", "due_date": "2026-03-04" },
+    { "label": "Sara starts the upgrade before handing over", "optional": true,
+      "match": [["start", "upgrade"], ["hand"]], "owner_email": "sara@example.com" }
+  ],
+  "decisions": [
+    { "label": "Production stays on 14 until after the freeze", "match": [["production"]] }
+  ],
+  "open_questions": [
+    { "label": "Who decides the monitoring contract renewal", "match": [["monitoring"], ["contract"]] }
+  ]
+}
